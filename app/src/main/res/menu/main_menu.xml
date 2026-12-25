@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Пункт 1: О приложении -->
+    <item
+        android:id="@+id/action_about"
+        android:title="О приложении"
+        app:showAsAction="never"/>
+
+    <!--Пункт 2: Быстрая очистка истории -->
+    <item
+        android:id="@+id/action_clear_history"
+        android:title="Очистить историю"
+        app:showAsAction="never"/>
+
+    <!--Пункт 3: Завершить смену  -->
+    <item
+        android:id="@+id/action_end_shift"
+        android:title="Завершить смену"
+        app:showAsAction="never"/>
+</menu>
